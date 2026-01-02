@@ -1,0 +1,21 @@
+.section {
+  padding-block: var(--section-padding-block);
+}
+
+.inner {
+  /* Container utility handles width/padding */
+}
+
+/* Background variants */
+.default {
+  background-color: var(--color-background);
+}
+
+.muted {
+  background-color: var(--color-border);
+}
+
+.accent {
+  background-color: var(--color-accent);
+  color: white;
+}

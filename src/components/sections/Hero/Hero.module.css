@@ -1,0 +1,29 @@
+.content {
+  --flow-space: var(--space-lg);
+  text-align: center;
+  padding-block: var(--space-4xl);
+}
+
+.title {
+  font-size: var(--text-5xl);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: var(--text-xl);
+  color: var(--color-muted);
+  max-width: 40ch;
+  margin-inline: auto;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: var(--text-4xl);
+  }
+
+  .subtitle {
+    font-size: var(--text-lg);
+  }
+}

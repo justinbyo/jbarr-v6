@@ -1,33 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Justin Barr Portfolio
 
-## Getting Started
+Personal portfolio website built with Next.js 16, TypeScript, and CSS Modules.
 
-First, run the development server:
+## Project Structure
+
+```
+src/
+├── app/                    # Next.js App Router pages
+│   ├── layout.tsx          # Root layout (fonts, global styles)
+│   └── page.tsx            # Home page (composes sections)
+├── components/
+│   ├── Section/            # Shared section wrapper component
+│   └── sections/           # Page section components (Hero, etc.)
+└── styles/
+    └── globals.css         # Reset, design tokens, utilities
+```
+
+## CSS Architecture
+
+- **Global tokens** in `src/styles/globals.css` — CSS custom properties for colors, typography, spacing
+- **Co-located CSS Modules** — Each component has its own `.module.css` file alongside it
+- **Minimal utilities** — `.container`, `.flow`, `.visually-hidden`, `.full-bleed`, `.text-balance`, `.transition`
+
+## Adding a New Section
+
+1. Create a folder in `src/components/sections/` (e.g., `About/`)
+2. Add `About.tsx`, `About.module.css`, and `index.ts`
+3. Use the `<Section>` wrapper for consistent padding
+4. Import and add to `src/app/page.tsx`
+
+## Development
+
+### Prerequisites
+
+- Node.js 18+
+- npm
+
+### Setup
+
+```bash
+npm install
+```
+
+### Dev Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Runs at [http://localhost:3000](http://localhost:3000) with hot reload. CSS changes apply instantly on save.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+### Lint
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run lint
+```
 
 ## Deploy on Vercel
 
