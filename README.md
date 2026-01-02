@@ -1,4 +1,4 @@
-# Justin Barr Portfolio
+# Justin Barr Young Portfolio
 
 Personal portfolio website built with Next.js 16, TypeScript, and CSS Modules.
 
